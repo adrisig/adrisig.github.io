@@ -1,9 +1,9 @@
 # Basic Information
-title: Your Name
-position: Ph.D. Student
-affiliation: Your Affiliation
-affiliation_link: https://www.example.edu/
-email: yourname (at) example.edu
+title: Adriana Signorini, Ed.D.
+position: Educational Assessment Coordinator
+affiliation: University of California, Merced
+affiliation_link: http://ucmerced.edu/
+email: asignorini@ucmerced.edu
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
@@ -13,11 +13,11 @@ canonical: https://minimal-light-theme.yliu.me/
 
 # Links
 # If you don't need one of them, you may delete the corresponding line.
-google_scholar: https://scholar.google.com/
-cv_link: assets/files/curriculum_vitae.pdf
-github_link: https://github.com/
-linkedin: https://www.linkedin.com/
-twitter: https://twitter.com/
+google_scholar: https://scholar.google.com/citations?user=L64FNZkAAAAJ
+cv_link: assets/files/AdrianaSignorini_Resume_2026.pdf
+github_link: https://github.com/adrisig
+linkedin: https://www.linkedin.com/in/adriana-signorini-ed-d-a88a8420/
+# twitter: https://twitter.com/
 
 # Images (e.g., your profile picture and your website's favicon)
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively.
