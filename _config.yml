@@ -2,14 +2,14 @@
 title: Adriana Signorini, Ed.D.
 position: Educational Assessment Coordinator
 affiliation: University of California, Merced
-affiliation_link: http://ucmerced.edu/
+affiliation_link: https://www.ucmerced.edu/
 email: asignorini@ucmerced.edu
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant Jekyll theme for an academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: Adriana Signorini
+description: Adriana Signorini's website
+canonical: https://adrianasignorini.com/
 
 # Links
 # If you don't need one of them, you may delete the corresponding line.
@@ -21,13 +21,13 @@ linkedin: https://www.linkedin.com/in/adriana-signorini-ed-d-a88a8420/
 
 # Images (e.g., your profile picture and your website's favicon)
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively.
-avatar: ./assets/img/avatar.png
+avatar: ./assets/img/adriana.jpg
 favicon: ./assets/img/favicon.png
 favicon_dark: ./assets/img/favicon-dark.png
 
 # Footnote
 # You may use this option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
-enable_footnote: true
+enable_footnote: false
 
 # Auto Dark Mode
 # You may use this option to disable the automatic dark theme.
