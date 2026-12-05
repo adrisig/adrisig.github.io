@@ -53,7 +53,7 @@
         {% endif %}
         {% if site.affiliation %}
         {% if site.affiliation_link %}
-        <a href="{{ site.affiliation_link }}" rel="noopener"><autocolor>{{ site.affiliation }}</autocolor></a>
+        <a href="{{ site.affiliation_link }}" rel="noopener noreferrer" target="_blank"><autocolor>{{ site.affiliation }}</autocolor></a>
         {% else %}
         <autocolor>{{ site.affiliation }}</autocolor>
         {% endif %}
@@ -67,25 +67,25 @@
         <br>
         <div class="social-icons">
         {% if site.google_scholar %}
-        <a href="{{ site.google_scholar }}">
+        <a href="{{ site.google_scholar }}" rel="noopener noreferrer" target="_blank">
           <i class="ai ai-google-scholar"></i>
         </a>  
         {% endif %}
 
         {% if site.cv_link %}
-        <a href="{{ site.cv_link }}">
+        <a href="{{ site.cv_link }}" rel="noopener noreferrer" target="_blank">
           <i class="ai ai-cv"></i>
         </a>
         {% endif %}
 
         {% if site.github_link %}
-        <a href="{{ site.github_link }}">
+        <a href="{{ site.github_link }}" rel="noopener noreferrer" target="_blank">
           <i class="fab fa-github"></i>
         </a>
         {% endif %}
 
         {% if site.linkedin %}
-        <a href="{{ site.linkedin }}">
+        <a href="{{ site.linkedin }}" rel="noopener noreferrer" target="_blank">
           <i class="fab fa-linkedin"></i>
         </a>
         {% endif %}
