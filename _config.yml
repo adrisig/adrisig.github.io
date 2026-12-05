@@ -22,8 +22,8 @@ linkedin: https://www.linkedin.com/in/adriana-signorini-ed-d-a88a8420/
 # Images (e.g., your profile picture and your website's favicon)
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively.
 avatar: ./assets/img/adriana.jpg
-favicon: ./assets/img/favicon.png
-favicon_dark: ./assets/img/favicon-dark.png
+favicon: ./assets/img/ucmerced.ico
+favicon_dark: ./assets/img/ucmerced.ico
 
 # Footnote
 # You may use this option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
