@@ -22,6 +22,7 @@ Signorini, A., Lor, Y., Tran, T., Navarro, E., Li, T., Murillo, A., … Misra, A
 
 Ditta, A. S., Signorini, A., Williams, M., Johns, E. R., Aebersold, A., Zimmerman, J., Eastman, S., Sato, B. & Kranzfelder, P., (2025) “Let’s discuss our COPUS together: Findings from data-informed faculty professional development programs across three campuses”, To Improve the Academy: A Journal of Educational Development 44(2). doi: https://doi.org/10.3998/tia.6826
 
+## Pedagogical Resources 
 <img width="624" height="74" alt="image" src="https://github.com/user-attachments/assets/4b82e205-a70d-42d2-a9ff-91e696d99278" />
 
 <!-- {% include_relative _includes/publications.md %} --> 
