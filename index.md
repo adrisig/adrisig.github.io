@@ -18,8 +18,10 @@ I don't study educational practices in isolation. I design educational intervent
 
 ## News
 
+Signorini, A., Lor, Y., Tran, T., Navarro, E., Li, T., Murillo, A., … Misra, A. (2026). Assessing the impact of a student-faculty pedagogical partnership to infuse equity and improve the student learning experience at a minority-serving institution. International Journal for Students as Partners, 10(1). https://doi.org/10.15173/ijsap.v10i1.6849
 
+Ditta, A. S., Signorini, A., Williams, M., Johns, E. R., Aebersold, A., Zimmerman, J., Eastman, S., Sato, B. & Kranzfelder, P., (2025) “Let’s discuss our COPUS together: Findings from data-informed faculty professional development programs across three campuses”, To Improve the Academy: A Journal of Educational Development 44(2). doi: https://doi.org/10.3998/tia.6826
 
-<!-- {% include_relative _includes/publications.md %} -->
+<!-- {% include_relative _includes/publications.md %} --> 
 
 <!-- {% include_relative _includes/service.md %} -->
