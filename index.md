@@ -3,12 +3,18 @@ layout: homepage
 ---
 
 ## About Me
+**I design the conditions, relationships, and structures that enable others to improve teaching and learning together.**
 
-At the University of California-Merced, I serve as an educational developer and assessment coordinator for the Center for Engaged Teaching and Learning. My primary responsibility in the Center entails coordinating the <a href="https://teach.ucmerced.edu/satal" rel="noopener noreferrer" target="_blank">Students Assessing Teaching and Learning</a> program and consulting with faculty on evidence-based teaching and learning. Before coming to Merced, I co-founded and directed an English-language school in my hometown of Rafaela, Argentina.
+My work centers on building collaborative educational ecosystems that bridge faculty and student perspectives, advance peer learning, and translate assessment evidence into meaningful pedagogical change. Through student–faculty partnerships, educational innovation, and institutional capacity building, I develop sustainable approaches that position students as active contributors to educational development and support faculty in cultivating equitable, inclusive, and learner-centered environments.
+
+At the University of California, Merced, I serve as an educational developer and assessment coordinator in the Center for Engaged Teaching and Learning (CETL). I founded and coordinate the Students Assessing Teaching and Learning (SATAL) program, which engages undergraduate students as pedagogical partners in supporting faculty and advancing teaching and learning. My work also encompasses faculty consultation on evidence-informed teaching practices and the development of institutional initiatives, such as the Learning Assistant (LA) Program, that leverage peer learning to enhance student engagement and success.
+
+Before joining UC Merced, I co-founded and directed an English-language school in my hometown of Rafaela, Argentina. This entrepreneurial and educational experience laid the foundation for my ongoing commitment to educational innovation, collaborative learning, and the transformative potential of education.
 
 ## Research Interests
+How can we redesign higher education so that students and faculty become co-creators of educational knowledge, practices, and institutional change?
 
-
+I don't study educational practices in isolation. I design educational interventions, implement them, investigate their impact, and use the findings to refine and expand them. This positions my work within design-based educational research and the scholarship of educational development.
 
 ## News
 
