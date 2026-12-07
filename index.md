@@ -27,8 +27,14 @@ Ditta, A. S., Signorini, A., Williams, M., Johns, E. R., Aebersold, A., Zimmerma
 
 **Entry Survey**: Getting to Know you Students at the beginning of the Term
 Questions + Guidelines
-The first weeks of class are essential for laying the foundation for a successful term. One effective way to build rapport and learn more about your students’ backgrounds and preparation is by using an entry survey to provide insight into their perspectives, spark meaningful discussions on appropriate use, and help you clearly communicate your expectations and course policies.
-The questionnaire and a handout with suggestions for responding to students based on the results. You can easily adapt the survey to fit your course needs.
+The first weeks of class are an important time to set the tone for the term and to better understand
+your students’ backgrounds, experiences, and preparation for the course. A simple and effective way to do this is by
+administering the entry survey questionnaire..
+This tool can help you:
+● Build early rapport with students.
+● Gather insights into their prior experiences and expectations.
+● Open space for conversations about your course policies, including the use of AI.
+The questionnaire and a handout with suggestions for responding to students based on the results. You can easily adapt the survey to fit your course needs. (need to link 3 things here)
 
 **Mid-Term Feedback**: An Invitation to Support your Students' Learning. 
 Questions + Interpretation Guide
