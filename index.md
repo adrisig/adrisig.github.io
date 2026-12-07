@@ -59,7 +59,7 @@ Use this POD Innovation Award-winning resource to encourage broad participation 
 
 Reference:
 Signorini, A., Abuan, M., Pakkanal, G. & Dorantes, S. (2020). Students Helping Students Provide Valuable Feedback on Course Evaluations. To Improve the Academy. A Journal of Educational Development. DOI: https://doi.org/10.3998/tia.17063888.0039.204
-<img width="468" height="103" alt="image" src="https://github.com/user-attachments/assets/172a8037-b711-40b4-9905-9cb13f3d4d62" />
+
 
 
 <!-- {% include_relative _includes/publications.md %} --> 
