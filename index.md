@@ -50,9 +50,6 @@ What suggestions do you have for the instructor to improve your learning?
 (interpretation guide)
 
 
-<img width="468" height="150" alt="image" src="https://github.com/user-attachments/assets/d528ae91-267a-4c43-b6f6-4a4931593c5c" />
-
-
 
 **Final Course Evaluation**: Collecting Actionable Student Feedback
 Use this POD Innovation Award-winning resource to encourage broad participation and meaningful student feedback during final course evaluations. Before students complete their final course evaluations, take a few minutes to help them reflect and prepare to give specific, constructive feedback.
