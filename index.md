@@ -31,9 +31,9 @@ The first weeks of class are an important time to set the tone for the term and 
 your students’ backgrounds, experiences, and preparation for the course. A simple and effective way to do this is by
 administering the entry survey questionnaire..
 This tool can help you:
-● Build early rapport with students.
-● Gather insights into their prior experiences and expectations.
-● Open space for conversations about your course policies, including the use of AI.
+• Build early rapport with students.
+• Gather insights into their prior experiences and expectations.
+• Open space for conversations about your course policies, including the use of AI.
 The questionnaire and a handout with suggestions for responding to students based on the results. You can easily adapt the survey to fit your course needs. (need to link 3 things here)
 
 **Mid-Term Feedback**: An Invitation to Support your Students' Learning. 
