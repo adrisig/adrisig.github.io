@@ -25,13 +25,44 @@ Ditta, A. S., Signorini, A., Williams, M., Johns, E. R., Aebersold, A., Zimmerma
 ## Pedagogical Resources 
 <img width="624" height="74" alt="image" src="https://github.com/user-attachments/assets/4b82e205-a70d-42d2-a9ff-91e696d99278" />
 
-**Entry Survey**: Questions + Guidelines
+**Entry Survey**: Getting to Know you Students at the beginning of the Term
+Questions + Guidelines
+The first weeks of class are essential for laying the foundation for a successful term. One effective way to build rapport and learn more about your students’ backgrounds and preparation is by using an entry survey to provide insight into their perspectives, spark meaningful discussions on appropriate use, and help you clearly communicate your expectations and course policies.
+The questionnaire and a handout with suggestions for responding to students based on the results. You can easily adapt the survey to fit your course needs.
 
-**Mid-Term Survey**: Questions + Interpretation Guide
+**Mid-Term Feedback**: An Invitation to Support your Students' Learning. 
+Questions + Interpretation Guide
+As we reach the midpoint of the term, this is a valuable moment to gather feedback about how students’ learning is progressing. Mid-term feedback provides a low-stakes opportunity to identify what’s working, clarify expectations, and make timely adjustments that support engagement and success.
+Mid-term feedback helps:
+•	Strengthen communication with students
+•	Surface questions or misunderstandings early
+•	Reinforce what is supporting learning
+•	Demonstrate your commitment to responsive teaching.
+Here are four simple questions to collect the student perspective on their learning experience:
+1) What aspects of the course are most effective in helping you learns?
+2) What changes could be made to this course to better help you learn? 
+3) What have you done so far this term that is helping you learn in this course?
+4) What else could you do to help you learn in this course?
 
-**Final Course Evaluation**: Video on Student Feedback
-Before final course evaluations, share the student feedback rubric to guide students as they reflect on the class and instructional support. 
-Consider embedding this video in your presentation or CatCourses to inform students about best practices for providing feedback on teaching before final course evaluations.
+Inviting feedback also signals that you care about students’ experiences and are committed to building a relationship-rich classroom grounded in trust and responsiveness. Even small changes can strengthen students’ sense of belonging and partnership in the learning process. 
+Mid-term Feedback Interpretation Guide: This guide addresses student comments to question 2 (Q2) in the Mid-term Feedback survey:
+What suggestions do you have for the instructor to improve your learning?
+(interpretation guide)
+
+
+<img width="468" height="150" alt="image" src="https://github.com/user-attachments/assets/d528ae91-267a-4c43-b6f6-4a4931593c5c" />
+
+
+
+**Final Course Evaluation**: Collecting Actionable Student Feedback
+Use this POD Innovation Award-winning resource to encourage broad participation and meaningful student feedback during final course evaluations. Before students complete their final course evaluations, take a few minutes to help them reflect and prepare to give specific, constructive feedback.
+1. Write the course learning outcomes on the board and ask students to think about how the course helped them make progress toward those outcomes.
+2. Share the student feedback rubric to guide students as they reflect on their learning experiences and the instructional support they received.
+3. Consider embedding this short video on giving feedback on teaching in your presentation to show students how to make their feedback specific and actionable(link: https://www.youtube.com/watch?v=p2Vxiree0bU)
+
+Reference:
+Signorini, A., Abuan, M., Pakkanal, G. & Dorantes, S. (2020). Students Helping Students Provide Valuable Feedback on Course Evaluations. To Improve the Academy. A Journal of Educational Development. DOI: https://doi.org/10.3998/tia.17063888.0039.204
+<img width="468" height="103" alt="image" src="https://github.com/user-attachments/assets/172a8037-b711-40b4-9905-9cb13f3d4d62" />
 
 
 <!-- {% include_relative _includes/publications.md %} --> 
