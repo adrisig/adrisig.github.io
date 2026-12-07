@@ -25,11 +25,15 @@ Ditta, A. S., Signorini, A., Williams, M., Johns, E. R., Aebersold, A., Zimmerma
 ## Pedagogical Resources 
 <img width="624" height="74" alt="image" src="https://github.com/user-attachments/assets/4b82e205-a70d-42d2-a9ff-91e696d99278" />
 
-Entry Survey: Questions + Guidelines
+**Entry Survey**: Questions + Guidelines
 
-Mid-Term Survey: Questions + Interpretation Guide
+**Mid-Term Survey**: Questions + Interpretation Guide
 
-Final Course Evaluation: Video on Student Feedback
+**Final Course Evaluation**: Video on Student Feedback
+Before final course evaluations, share the student feedback rubric to guide students as they reflect on the class and instructional support. 
+Consider embedding this video in your presentation or CatCourses to inform students about best practices for providing feedback on teaching before final course evaluations.
+
+
 <!-- {% include_relative _includes/publications.md %} --> 
 
 <!-- {% include_relative _includes/service.md %} -->
