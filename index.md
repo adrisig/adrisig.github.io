@@ -46,7 +46,7 @@ Mid-term feedback helps:
 •	Reinforce what is supporting learning
 •	Demonstrate your commitment to responsive teaching.
 Here are four simple questions to collect the student perspective on their learning experience:
-1) What aspects of the course are most effective in helping you learns?
+1) What aspects of the course are most effective in helping you learn?
 2) What changes could be made to this course to better help you learn? 
 3) What have you done so far this term that is helping you learn in this course?
 4) What else could you do to help you learn in this course?
