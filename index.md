@@ -25,6 +25,7 @@ Ditta, A. S., Signorini, A., Williams, M., Johns, E. R., Aebersold, A., Zimmerma
 ## Pedagogical Resources 
 <img width="624" height="74" alt="image" src="https://github.com/user-attachments/assets/4b82e205-a70d-42d2-a9ff-91e696d99278" />
 (Adjust the graph)
+
 **Entry Survey**: Getting to Know you Students at the beginning of the Term
 Questions + Guidelines
 The first weeks of class are an important time to set the tone for the term and to better understand
