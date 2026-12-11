@@ -26,16 +26,22 @@ Ditta, A. S., Signorini, A., Williams, M., Johns, E. R., Aebersold, A., Zimmerma
 <img width="624" height="74" alt="image" src="https://github.com/user-attachments/assets/4b82e205-a70d-42d2-a9ff-91e696d99278" />
 (Adjust the graph)
 
-**Entry Survey**: Getting to Know you Students at the beginning of the Term
+<p style="margin: 0 0 10px;">
+<b>Entry Survey</b>:<br>Getting to Know you Students at the beginning of the Term
 Questions + Guidelines
 The first weeks of class are an important time to set the tone for the term and to better understand
 your students’ backgrounds, experiences, and preparation for the course. A simple and effective way to do this is by
 administering the entry survey questionnaire..
 This tool can help you:
-• Build early rapport with students.
-• Gather insights into their prior experiences and expectations.
-• Open space for conversations about your course policies, including the use of AI.
-The questionnaire and a handout with suggestions for responding to students based on the results. You can easily adapt the survey to fit your course needs. (need to link 3 things here)
+</p>
+<ul style="margin: 0 0 10px;">
+    <li>Build early rapport with students.</li>
+    <li>Gather insights into their prior experiences and expectations.</li>
+    <li>Open space for conversations about your course policies, including the use of AI.</li>
+</ul>
+The questionnaire and a handout with suggestions for responding to students based on the results. You can easily adapt the survey to fit your course needs. 
+
+Entry Survey Questionnaire &#124; <a href="assets/files/entry-survey/Questions_Rationale.pdf" target="_blank" rel="noopener noreferrer">Questions Rationale</a> &#124; <a href="assets/files/entry-survey/Activities_Based_On_Results.pdf" target="_blank" rel="noopener noreferrer">Activities Based On Results</a>
 
 **Mid-Term Feedback**: An Invitation to Support your Students' Learning. 
 Questions + Interpretation Guide
