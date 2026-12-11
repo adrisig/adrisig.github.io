@@ -45,20 +45,25 @@ The questionnaire and a handout with suggestions for responding to students base
 
 Entry Survey Questionnaire &#124; <a href="assets/files/entry-survey/Questions_Rationale.pdf" target="_blank" rel="noopener noreferrer">Questions Rationale</a> &#124; <a href="assets/files/entry-survey/Activities_Based_On_Results.pdf" target="_blank" rel="noopener noreferrer">Activities Based On Results</a>
 
-**Mid-Term Feedback**: An Invitation to Support your Students' Learning. 
+<p style="margin: 0 0 10px;">
+<b>Mid-Term Feedback</b>: An Invitation to Support your Students' Learning. 
 Questions + Interpretation Guide
 As we reach the midpoint of the term, this is a valuable moment to gather feedback about how students’ learning is progressing. Mid-term feedback provides a low-stakes opportunity to identify what’s working, clarify expectations, and make timely adjustments that support engagement and success.
 Mid-term feedback helps:
-•	Strengthen communication with students
-•	Surface questions or misunderstandings early
-•	Reinforce what is supporting learning
-•	Demonstrate your commitment to responsive teaching.
-Here are four simple questions to collect the student perspective on their learning experience:
-1) What aspects of the course are most effective in helping you learn?
-2) What changes could be made to this course to better help you learn? 
-3) What have you done so far this term that is helping you learn in this course?
-4) What else could you do to help you learn in this course?
-
+</p>
+<ul style="margin: 0 0 10px;">
+    <li>Strengthen communication with students</li>
+    <li>Surface questions or misunderstandings early</li>
+    <li>Reinforce what is supporting learning</li>
+    <li>Demonstrate your commitment to responsive teaching</li>
+</ul>
+<p style="margin: 0 0 10px;">Here are four simple questions to collect the student perspective on their learning experience:</p>
+<ol style="margin: 0 0 10px;">
+    <li>What aspects of the course are most effective in helping you learn?</li>
+    <li>What changes could be made to this course to better help you learn?</li>
+    <li>What have you done so far this term that is helping you learn in this course?</li>
+    <li>What else could you do to help you learn in this course?</li>
+</ol>
 Inviting feedback also signals that you care about students’ experiences and are committed to building a relationship-rich classroom grounded in trust and responsiveness. Even small changes can strengthen students’ sense of belonging and partnership in the learning process. 
 Mid-term Feedback Interpretation Guide: This guide addresses student comments to question 2 (Q2) in the Mid-term Feedback survey:
 What suggestions do you have for the instructor to improve your learning?
@@ -69,7 +74,7 @@ What suggestions do you have for the instructor to improve your learning?
 Use this POD Innovation Award-winning resource to encourage broad participation and meaningful student feedback during final course evaluations. Before students complete their final course evaluations, take a few minutes to help them reflect and prepare to give specific, constructive feedback.
 1. Write the course learning outcomes on the board and ask students to think about how the course helped them make progress toward those outcomes.
 2. Share the student feedback rubric to guide students as they reflect on their learning experiences and the instructional support they received.
-3. Consider embedding this short video on giving feedback on teaching in your presentation to show students how to make their feedback specific and actionable(link: https://www.youtube.com/watch?v=p2Vxiree0bU)
+3. Consider embedding <a href="https://www.youtube.com/watch?v=p2Vxiree0bU" target="_blank" rel="noopener noreferrer">this short video</a> on giving feedback on teaching in your presentation to show students how to make their feedback specific and actionable
 
 Reference:
 Signorini, A., Abuan, M., Pakkanal, G. & Dorantes, S. (2020). Students Helping Students Provide Valuable Feedback on Course Evaluations. To Improve the Academy. A Journal of Educational Development. DOI: https://doi.org/10.3998/tia.17063888.0039.204
