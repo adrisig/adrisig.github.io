@@ -45,7 +45,7 @@ The questionnaire and a handout with suggestions for responding to students base
 <a href="assets/files/entry-survey/Entry_Survey.pdf" target="_blank" rel="noopener noreferrer">Entry Survey Questionnaire</a> &#124; <a href="assets/files/entry-survey/Questions_Rationale.pdf" target="_blank" rel="noopener noreferrer">Questions Rationale</a> &#124; <a href="assets/files/entry-survey/Activities_Based_On_Results.pdf" target="_blank" rel="noopener noreferrer">Activities Based On Results</a>
 
 <p style="margin: 0 0 10px;">
-<b>Mid-Term Feedback</b>: An Invitation to Support your Students' Learning. 
+<b>Mid-Term Feedback</b>: An Invitation to Support your Students' Learning.<br>
 Questions + Interpretation Guide
 As we reach the midpoint of the term, this is a valuable moment to gather feedback about how students’ learning is progressing. Mid-term feedback provides a low-stakes opportunity to identify what’s working, clarify expectations, and make timely adjustments that support engagement and success.
 Mid-term feedback helps:
