@@ -28,7 +28,7 @@ Ditta, A. S., Signorini, A., Williams, M., Johns, E. R., Aebersold, A., Zimmerma
 <b>Pedagogical Assessment Timeline</b><br>
 <img height="80" alt="image" src="assets/img/Pedagogical_Assessment_Timeline.png" />
 <p style="margin: 0 0 10px;">
-<b>Entry Survey</b>:<br>Getting to Know you Students at the beginning of the Term
+<b>Entry Survey</b>:Getting to Know you Students at the beginning of the Term.<br>
 Questions + Guidelines
 The first weeks of class are an important time to set the tone for the term and to better understand
 your students’ backgrounds, experiences, and preparation for the course. A simple and effective way to do this is by
@@ -69,7 +69,7 @@ What suggestions do you have for the instructor to improve your learning?</p>
 
 <p style="margin: 0 0 10px;"><a href="assets/files/msf/Interpretation_Guide.pdf" target="_blank" rel="noopener noreferrer">Interpretation Guide</a></p>
 
-**Final Course Evaluation**: Collecting Actionable Student Feedback
+**Final Course Evaluation**: Collecting Actionable Student Feedback <br>
 Use this POD Innovation Award-winning resource to encourage broad participation and meaningful student feedback during final course evaluations. Before students complete their final course evaluations, take a few minutes to help them reflect and prepare to give specific, constructive feedback.
 1. Write the course learning outcomes on the board and ask students to think about how the course helped them make progress toward those outcomes.
 2. Share the student feedback rubric to guide students as they reflect on their learning experiences and the instructional support they received.
