@@ -43,7 +43,7 @@ This tool can help you:
 </ul>
 The questionnaire and a handout with suggestions for responding to students based on the results. You can easily adapt the survey to fit your course needs. 
 
-Entry Survey Questionnaire &#124; <a href="assets/files/entry-survey/Questions_Rationale.pdf" target="_blank" rel="noopener noreferrer">Questions Rationale</a> &#124; <a href="assets/files/entry-survey/Activities_Based_On_Results.pdf" target="_blank" rel="noopener noreferrer">Activities Based On Results</a>
+<a href="assets/files/entry-survey/Entry_Survey.pdf" target="_blank" rel="noopener noreferrer">Entry Survey Questionnaire</a> &#124; <a href="assets/files/entry-survey/Questions_Rationale.pdf" target="_blank" rel="noopener noreferrer">Questions Rationale</a> &#124; <a href="assets/files/entry-survey/Activities_Based_On_Results.pdf" target="_blank" rel="noopener noreferrer">Activities Based On Results</a>
 
 <p style="margin: 0 0 10px;">
 <b>Mid-Term Feedback</b>: An Invitation to Support your Students' Learning. 
