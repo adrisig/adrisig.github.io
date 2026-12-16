@@ -30,22 +30,22 @@ Ditta, A. S., Signorini, A., Williams, M., Johns, E. R., Aebersold, A., Zimmerma
 <p style="margin: 0 0 10px;">
 <b>Entry Survey</b>: Getting to Know your Students at the beginning of the Term.<br>
 The first weeks of class are an important time to set the tone for the term and to better understand
-your students’ backgrounds, experiences, and preparation for the course. A simple and effective way to do this is by
-administering the entry survey questionnaire..
+your students’ backgrounds, lived experiences, and preparation for the course. A simple and effective way to do this is by
+administering an entry survey questionnaire.
 This tool can help you:
 </p>
 <ul style="margin: 0 0 10px;">
     <li>Build early rapport with students.</li>
     <li>Gather insights into their prior experiences and expectations.</li>
-    <li>Open space for conversations about your course policies, including the use of AI.</li>
+    <li>Open space for conversations about your course goals, structure, policies, including the use of AI.</li>
 </ul>
-The questionnaire and a handout with suggestions for responding to students based on the results. You can easily adapt the survey to fit your course needs. 
+The questionnaire and the handout with suggestions offer options to respond to students based on the results. You can easily adapt the survey to fit your course needs. 
 
 <a href="assets/files/entry-survey/Entry_Survey.pdf" target="_blank" rel="noopener noreferrer">Entry Survey Questionnaire</a> &#124; <a href="assets/files/entry-survey/Questions_Rationale.pdf" target="_blank" rel="noopener noreferrer">Questions Rationale</a> &#124; <a href="assets/files/entry-survey/Activities_Based_On_Results.pdf" target="_blank" rel="noopener noreferrer">Activities Based On Results</a>
 
 <p style="margin: 0 0 10px;">
-<b>Mid-Term Feedback</b>: An Invitation to Support your Students' Learning.<br>
-As we reach the midpoint of the term, this is a valuable moment to gather feedback about how students’ learning is progressing. Mid-term feedback provides a low-stakes opportunity to identify what’s working, clarify expectations, and make timely adjustments that support engagement and success.
+<b>Mid-Term Feedback</b>: An Invitation to Support your Students' Learning and Experience.<br>
+As we reach the midpoint of the term, this is a valuable moment to gather feedback about how students’ learning and experience are progressing. Mid-term feedback provides a low-stakes opportunity to identify what’s working, clarify expectations, and make timely adjustments that support engagement and success.
 Mid-term feedback helps:
 </p>
 <ul style="margin: 0 0 10px;">
@@ -62,16 +62,16 @@ Mid-term feedback helps:
     <li>What else could you do to help you learn in this course?</li>
 </ol>
 <p style="margin: 0 0 10px;">Inviting feedback also signals that you care about students’ experiences and are committed to building a relationship-rich classroom grounded in trust and responsiveness. Even small changes can strengthen students’ sense of belonging and partnership in the learning process. 
-Mid-term Feedback Interpretation Guide: This guide addresses student comments to question 2 (Q2) in the Mid-term Feedback survey:
+The mid-term Feedback Interpretation Guide addresses student comments to question 2 (Q2) in the Mid-term Feedback survey:
 What suggestions do you have for the instructor to improve your learning?</p>
 
 <p style="margin: 0 0 10px;"><a href="assets/files/msf/Interpretation_Guide.pdf" target="_blank" rel="noopener noreferrer">Interpretation Guide</a></p>
 
 **Final Course Evaluation**: Collecting Actionable Student Feedback <br>
-Use this POD Innovation Award-winning resource to encourage broad participation and meaningful student feedback during final course evaluations. Before students complete their final course evaluations, take a few minutes to help them reflect and prepare to give specific, constructive feedback.
+This POD Innovation Award-winning resource encourages broad participation and meaningful student feedback during final course evaluations. Before students complete their final course evaluations, take a few minutes to help them reflect and prepare to give specific, descriptive, empathetic feedback.
 1. Write the course learning outcomes on the board and ask students to think about how the course helped them make progress toward those outcomes.
 2. Share the student feedback rubric to guide students as they reflect on their learning experiences and the instructional support they received.
-3. Consider embedding <a href="https://www.youtube.com/watch?v=p2Vxiree0bU" target="_blank" rel="noopener noreferrer">this short video</a> on giving feedback on teaching in your presentation to show students how to make their feedback specific and actionable
+3. Consider embedding <a href="https://www.youtube.com/watch?v=p2Vxiree0bU" target="_blank" rel="noopener noreferrer">this short video</a> on giving feedback on teaching in your presentation to show students how to make their feedback specific and actionable.
 
 Reference:
 Signorini, A., Abuan, M., Pakkanal, G. & Dorantes, S. (2020). Students Helping Students Provide Valuable Feedback on Course Evaluations. To Improve the Academy. A Journal of Educational Development. DOI: https://doi.org/10.3998/tia.17063888.0039.204
