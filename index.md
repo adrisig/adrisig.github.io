@@ -28,8 +28,7 @@ Ditta, A. S., Signorini, A., Williams, M., Johns, E. R., Aebersold, A., Zimmerma
 <b>Pedagogical Assessment Timeline</b><br>
 <img height="80" alt="image" src="assets/img/Pedagogical_Assessment_Timeline.png" />
 <p style="margin: 0 0 10px;">
-<b>Entry Survey</b>:Getting to Know you Students at the beginning of the Term.<br>
-Questions + Guidelines
+<b>Entry Survey</b>: Getting to Know your Students at the beginning of the Term.<br>
 The first weeks of class are an important time to set the tone for the term and to better understand
 your students’ backgrounds, experiences, and preparation for the course. A simple and effective way to do this is by
 administering the entry survey questionnaire..
@@ -46,7 +45,6 @@ The questionnaire and a handout with suggestions for responding to students base
 
 <p style="margin: 0 0 10px;">
 <b>Mid-Term Feedback</b>: An Invitation to Support your Students' Learning.<br>
-Questions + Interpretation Guide
 As we reach the midpoint of the term, this is a valuable moment to gather feedback about how students’ learning is progressing. Mid-term feedback provides a low-stakes opportunity to identify what’s working, clarify expectations, and make timely adjustments that support engagement and success.
 Mid-term feedback helps:
 </p>
