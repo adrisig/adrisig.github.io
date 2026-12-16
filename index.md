@@ -3,9 +3,9 @@ layout: homepage
 ---
 
 ## About Me
-**I design the conditions, relationships, and structures that enable others to improve teaching and learning together.**
+**My work centers on building collaborative educational ecosystems that bridge faculty and student perspectives, advance peer learning, and translate assessment evidence into meaningful pedagogical change.**
 
-My work centers on building collaborative educational ecosystems that bridge faculty and student perspectives, advance peer learning, and translate assessment evidence into meaningful pedagogical change. Through student–faculty partnerships, educational innovation, and institutional capacity building, I develop sustainable approaches that position students as active contributors to educational development and support faculty in cultivating equitable, inclusive, and learner-centered environments.
+Through student–faculty partnerships, educational innovation, and institutional capacity building, I develop sustainable approaches that position students as active contributors to educational development and support faculty in cultivating equitable, inclusive, and learner-centered environments.
 
 At the University of California, Merced, I serve as an educational developer and assessment coordinator in the Center for Engaged Teaching and Learning (CETL). I founded and coordinate the Students Assessing Teaching and Learning (SATAL) program, which engages undergraduate students as pedagogical partners in supporting faculty and advancing teaching and learning. My work also encompasses faculty consultation on evidence-informed teaching practices and the development of institutional initiatives, such as the Learning Assistant (LA) Program, that leverage peer learning to enhance student engagement and success.
 
