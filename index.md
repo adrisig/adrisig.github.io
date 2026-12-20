@@ -16,9 +16,10 @@ How can we redesign higher education so that students and faculty become co-crea
 
 My research integrates educational design, practice, and systematic inquiry through collaborative partnerships with students and faculty. Together, we co-design and implement educational interventions, investigate their impact, and use the findings to iteratively refine and expand them. Grounded in design-based educational research, participatory inquiry, and the scholarship of educational development, my work seeks to generate knowledge that informs both educational theory and practice while advancing equitable, participatory, and learner-centered higher education.
 
-My research approach investigates co-creation through co-creation itself. My programs are not isolated initiatives; they are interconnected sites of inquiry through which you investigate a larger question about the transformation of higher education.
+My research approach investigates co-creation through co-creation itself. My programs are not isolated initiatives; they are interconnected sites of inquiry through which I investigate a larger question about the transformation of higher education.
 
-## My Scholarly Identity: Educational Researcher | Educational Developer | Student-Faculty Partnership Scholar
+## My Scholarly Identity: 
+Educational Researcher | Educational Developer | Student-Faculty Partnership Scholar
 
 Signorini, A., Lor, Y., Tran, T., Navarro, E., Li, T., Murillo, A., … Misra, A. (2026). Assessing the impact of a student-faculty pedagogical partnership to infuse equity and improve the student learning experience at a minority-serving institution. International Journal for Students as Partners, 10(1). https://doi.org/10.15173/ijsap.v10i1.6849
 
