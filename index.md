@@ -32,13 +32,13 @@ My research approach investigates co-creation through co-creation itself. My pro
 
 <p>Signorini, A., Lor, Y., Tran, T., Navarro, E., Li, T., Murillo, A., Guerrero, F., Ramirez, M., Misra, A. (2026). Assessing the impact of a student-faculty pedagogical partnership to infuse equity and improve the student learning experience at a minority-serving institution. International Journal for Students as Partners, 10(1). <a href="https://doi.org/10.15173/ijsap.v10i1.6849" target="_blank" rel="noopener noreferrer">https://doi.org/10.15173/ijsap.v10i1.6849</a></p>
 
-Ditta, A. S., Signorini, A., Williams, M., Johns, E. R., Aebersold, A., Zimmerman, J., Eastman, S., Sato, B. & Kranzfelder, P., (2025) “Let’s discuss our COPUS together: Findings from data-informed faculty professional development programs across three campuses”, To Improve the Academy: A Journal of Educational Development 44(2). doi: https://doi.org/10.3998/tia.6826
+Ditta, A. S., Signorini, A., Williams, M., Johns, E. R., Aebersold, A., Zimmerman, J., Eastman, S., Sato, B. & Kranzfelder, P., (2025) “Let’s discuss our COPUS together: Findings from data-informed faculty professional development programs across three campuses”, To Improve the Academy: A Journal of Educational Development 44(2). doi: <a href="https://doi.org/10.3998/tia.6826" target="_blank" rel="noopener noreferrer">https://doi.org/10.3998/tia.6826</a>
 
 <h2 id="pedagogical-resources" style="scroll-margin-top: 20px;">
 <a href="#pedagogical-resources">Pedagogical Resources</a>
 </h2>
 <b>Pedagogical Assessment Timeline</b><br>
-<img height="80" alt="image" src="assets/img/Pedagogical_Assessment_Timeline.png" />
+<img height="100" alt="image" src="assets/img/Pedagogical_Assessment_Timeline.png" />
 <p style="margin: 0 0 10px;">
 <b>Entry Survey</b>: Getting to Know your Students at the beginning of the Term.<br>
 The first weeks of class are an important time to set the tone for the term and to better understand
@@ -83,7 +83,7 @@ What suggestions do you have for the instructor to improve your learning?</p>
 This POD Innovation Award-winning resource encourages broad participation and meaningful student feedback during final course evaluations. Before students complete their final course evaluations, take a few minutes to help them reflect and prepare to give specific, descriptive, empathetic feedback.
 
 1. Write the course learning outcomes on the board and ask students to think about how the course helped them make progress toward those outcomes.
-2. Share the student feedback rubric to guide students as they reflect on their learning experiences and the instructional support they received.
+2. Share the <a href="assets/files/student_feedback_rubric.docx">student feedback rubric</a> to guide students as they reflect on their learning experiences and the instructional support they received.
 3. Consider embedding <a href="https://www.youtube.com/watch?v=p2Vxiree0bU" target="_blank" rel="noopener noreferrer">this short video</a> on giving feedback on teaching in your presentation to show students how to make their feedback specific and actionable.
 
 Reference:

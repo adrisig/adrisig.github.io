@@ -1,5 +1,5 @@
-<h2 id="publications" class="publications-heading" style="scroll-margin-top: 20px;">
-<a href="#publications">Publications</a>
+<h2 id="related-publications" class="publications-heading" style="scroll-margin-top: 20px;">
+<a href="#related-publications">Related Publications</a>
 </h2>
 
 <div class="publications">
