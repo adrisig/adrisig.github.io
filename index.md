@@ -30,10 +30,6 @@ My research approach investigates co-creation through co-creation itself. My pro
 
 <h4 style="color: inherit;">Educational Researcher &#124; Educational Developer &#124; Student-Faculty Partnership Scholar</h4>
 
-<p>Signorini, A., Lor, Y., Tran, T., Navarro, E., Li, T., Murillo, A., Guerrero, F., Ramirez, M., Misra, A. (2026). Assessing the impact of a student-faculty pedagogical partnership to infuse equity and improve the student learning experience at a minority-serving institution. International Journal for Students as Partners, 10(1). <a href="https://doi.org/10.15173/ijsap.v10i1.6849" target="_blank" rel="noopener noreferrer">https://doi.org/10.15173/ijsap.v10i1.6849</a></p>
-
-Ditta, A. S., Signorini, A., Williams, M., Johns, E. R., Aebersold, A., Zimmerman, J., Eastman, S., Sato, B. & Kranzfelder, P., (2025) “Let’s discuss our COPUS together: Findings from data-informed faculty professional development programs across three campuses”, To Improve the Academy: A Journal of Educational Development 44(2). doi: <a href="https://doi.org/10.3998/tia.6826" target="_blank" rel="noopener noreferrer">https://doi.org/10.3998/tia.6826</a>
-
 <h2 id="pedagogical-resources" style="scroll-margin-top: 20px;">
 <a href="#pedagogical-resources">Pedagogical Resources</a>
 </h2>
@@ -85,9 +81,6 @@ This POD Innovation Award-winning resource encourages broad participation and me
 1. Write the course learning outcomes on the board and ask students to think about how the course helped them make progress toward those outcomes.
 2. Share the <a href="assets/files/student_feedback_rubric.docx">student feedback rubric</a> to guide students as they reflect on their learning experiences and the instructional support they received.
 3. Consider embedding <a href="https://www.youtube.com/watch?v=p2Vxiree0bU" target="_blank" rel="noopener noreferrer">this short video</a> on giving feedback on teaching in your presentation to show students how to make their feedback specific and actionable.
-
-Reference:
-Signorini, A., Abuan, M., Pakkanal, G. & Dorantes, S. (2020). Students Helping Students Provide Valuable Feedback on Course Evaluations. To Improve the Academy. A Journal of Educational Development. DOI: https://doi.org/10.3998/tia.17063888.0039.204
 
 {% include_relative _includes/publications.md %}
 
