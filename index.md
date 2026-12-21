@@ -83,7 +83,7 @@ What suggestions do you have for the instructor to improve your learning?</p>
 This POD Innovation Award-winning resource encourages broad participation and meaningful student feedback during final course evaluations. Before students complete their final course evaluations, take a few minutes to help them reflect and prepare to give specific, descriptive, empathetic feedback.
 
 1. Write the course learning outcomes on the board and ask students to think about how the course helped them make progress toward those outcomes.
-2. Share the student feedback rubric to guide students as they reflect on their learning experiences and the instructional support they received.
+2. Share the <a href="assets/files/student_feedback_rubric.docx">student feedback rubric</a> to guide students as they reflect on their learning experiences and the instructional support they received.
 3. Consider embedding <a href="https://www.youtube.com/watch?v=p2Vxiree0bU" target="_blank" rel="noopener noreferrer">this short video</a> on giving feedback on teaching in your presentation to show students how to make their feedback specific and actionable.
 
 Reference:
