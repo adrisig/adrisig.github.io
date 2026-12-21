@@ -8,3 +8,12 @@ main:
       bibtex: assets/citations/ijsap2026.txt
       image: ./assets/img/Research_Paper_Poster.png
       poster: ./assets/img/Research_Paper_Poster.png
+
+    - title: Let's discuss our COPUS together&#58; Findings from data-informed faculty professional development programs across three campuses
+      authors: Annie Stanfield Ditta, Adriana Signorini, Mathew Williams, Eric R. Johns, Andrea Aebersold, James Zimmerman, Samantha Eastman, Brian Sato, Petra Kranzfelder
+      conference_short: TIA
+      conference: To Improve the Academy&#58; A Journal of Educational Development
+      permalink: https://doi.org/10.3998/tia.6826
+      pdf: https://journals.publishing.umich.edu/tia/article/6826/galley/5294/view/
+      bibtex: assets/citations/tia2025.txt
+      image: assets/img/placeholder.jpeg
