@@ -38,7 +38,7 @@ Ditta, A. S., Signorini, A., Williams, M., Johns, E. R., Aebersold, A., Zimmerma
 <a href="#pedagogical-resources">Pedagogical Resources</a>
 </h2>
 <b>Pedagogical Assessment Timeline</b><br>
-<img height="80" alt="image" src="assets/img/Pedagogical_Assessment_Timeline.png" />
+<img height="100" alt="image" src="assets/img/Pedagogical_Assessment_Timeline.png" />
 <p style="margin: 0 0 10px;">
 <b>Entry Survey</b>: Getting to Know your Students at the beginning of the Term.<br>
 The first weeks of class are an important time to set the tone for the term and to better understand
