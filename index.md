@@ -107,12 +107,33 @@ layout: homepage
 <section class="section-block" id="pedagogical-resources">
   <h2>Pedagogical Resources</h2>
   <p class="section-intro">Practical tools for listening to students, responding to their insights, and closing the assessment cycle.</p>
-  <figure class="assessment-timeline">
-    <div class="assessment-timeline-graphic" aria-label="Pedagogical assessment timeline: Entry Survey, Mid-Term Feedback, Final Course Evaluation, Impact" role="img">
-      <img src="assets/img/Pedagogical_Assessment_Timeline.png" alt="" loading="lazy">
-      <span class="assessment-impact" aria-hidden="true">Impact</span>
-    </div>
-    <figcaption>Pedagogical assessment timeline</figcaption>
+  <figure class="assessment-timeline" aria-labelledby="assessment-timeline-title">
+    <figcaption id="assessment-timeline-title">
+      <strong>Pedagogical Assessment Timeline</strong>
+      <span>From understanding students to examining what changed.</span>
+    </figcaption>
+    <ol class="assessment-steps">
+      <li class="assessment-step assessment-entry">
+        <span class="assessment-stage">Beginning of term</span>
+        <strong>Entry Survey</strong>
+        <span class="assessment-purpose">Understand students</span>
+      </li>
+      <li class="assessment-step assessment-mid">
+        <span class="assessment-stage">Midpoint</span>
+        <strong>Mid-Term Feedback</strong>
+        <span class="assessment-purpose">Make timely adjustments</span>
+      </li>
+      <li class="assessment-step assessment-final">
+        <span class="assessment-stage">End of term</span>
+        <strong>Final Course Evaluation</strong>
+        <span class="assessment-purpose">Reflect on learning experiences</span>
+      </li>
+      <li class="assessment-step assessment-outcome">
+        <span class="assessment-stage">Follow-up</span>
+        <strong>Impact</strong>
+        <span class="assessment-purpose">Examine what changed</span>
+      </li>
+    </ol>
   </figure>
   <article class="resource">
     <div class="resource-stage">Beginning of the term</div>
