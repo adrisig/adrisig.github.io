@@ -17,3 +17,12 @@ main:
       pdf: https://journals.publishing.umich.edu/tia/article/6826/galley/5294/view/
       bibtex: assets/citations/tia2025.txt
       image: assets/img/placeholder.jpeg
+
+    - title: Students Helping Students Provide Valuable Feedback on Course Evaluations
+      authors: Adriana Signorini, Mariana Abuan, Gautam Panakkal, and Sandy Dorantes
+      conference_short: TIA
+      conference: To Improve the Academy&#58; A Journal of Educational Development
+      permalink: https://doi.org/10.3998/tia.17063888.0039.204
+      pdf: https://quod.lib.umich.edu/cgi/p/pod/dod-idx/students-helping-students-provide-valuable-feedback.pdf?c=tia;idno=17063888.0039.204;format=pdf
+      bibtex: assets/citations/tia2020.txt
+      image: assets/img/placeholder2.jpeg
