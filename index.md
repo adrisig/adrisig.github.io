@@ -2,7 +2,10 @@
 layout: homepage
 ---
 
-## About Me
+<h2 id="about-me" style="scroll-margin-top: 20px;">
+<a href="#about-me">About Me</a>
+</h2>
+
 **My work centers on building collaborative educational ecosystems that bridge faculty and student perspectives, advance peer learning, and translate assessment evidence into meaningful pedagogical change.**
 
 Through student–faculty partnerships, educational innovation, and institutional capacity building, I develop sustainable approaches that position students as active contributors to educational development and support faculty in cultivating equitable, inclusive, and learner-centered environments.
@@ -11,17 +14,23 @@ At the University of California, Merced, I serve as an educational developer and
 
 Before joining UC Merced, I co-founded and directed an English-language school in my hometown of Rafaela, Argentina. This entrepreneurial and educational experience laid the foundation for my ongoing commitment to educational innovation, collaborative learning, and the transformative potential of education.
 
-## Research Interests
+<h2 id="research-interests" style="scroll-margin-top: 20px;">
+<a href="#research-interests">Research Interests</a>
+</h2>
+
 How can we redesign higher education so that students and faculty become co-creators of educational knowledge, practices, and institutional change?
 
 My research integrates educational design, practice, and systematic inquiry through collaborative partnerships with students and faculty. Together, we co-design and implement educational interventions, investigate their impact, and use the findings to iteratively refine and expand them. Grounded in design-based educational research, participatory inquiry, and the scholarship of educational development, my work seeks to generate knowledge that informs both educational theory and practice while advancing equitable, participatory, and learner-centered higher education.
 
 My research approach investigates co-creation through co-creation itself. My programs are not isolated initiatives; they are interconnected sites of inquiry through which I investigate a larger question about the transformation of higher education.
 
-## My Scholarly Identity: 
-Educational Researcher | Educational Developer | Student-Faculty Partnership Scholar
+<h2 id="my-scholarly-identity" style="scroll-margin-top: 20px;">
+<a href="#my-scholarly-identity">My Scholarly Identity</a>
+</h2>
 
-Signorini, A., Lor, Y., Tran, T., Navarro, E., Li, T., Murillo, A., … Misra, A. (2026). Assessing the impact of a student-faculty pedagogical partnership to infuse equity and improve the student learning experience at a minority-serving institution. International Journal for Students as Partners, 10(1). https://doi.org/10.15173/ijsap.v10i1.6849
+<h4 style="color: inherit;">Educational Researcher &#124; Educational Developer &#124; Student-Faculty Partnership Scholar</h4>
+
+<p>Signorini, A., Lor, Y., Tran, T., Navarro, E., Li, T., Murillo, A., Guerrero, F., Ramirez, M., Misra, A. (2026). Assessing the impact of a student-faculty pedagogical partnership to infuse equity and improve the student learning experience at a minority-serving institution. International Journal for Students as Partners, 10(1). <a href="https://doi.org/10.15173/ijsap.v10i1.6849" target="_blank" rel="noopener noreferrer">https://doi.org/10.15173/ijsap.v10i1.6849</a></p>
 
 Ditta, A. S., Signorini, A., Williams, M., Johns, E. R., Aebersold, A., Zimmerman, J., Eastman, S., Sato, B. & Kranzfelder, P., (2025) “Let’s discuss our COPUS together: Findings from data-informed faculty professional development programs across three campuses”, To Improve the Academy: A Journal of Educational Development 44(2). doi: https://doi.org/10.3998/tia.6826
 
@@ -42,7 +51,7 @@ This tool can help you:
     <li>Gather insights into their prior experiences and expectations.</li>
     <li>Open space for conversations about your course goals, structure, policies, including the use of AI.</li>
 </ul>
-The questionnaire and the handout with suggestions offer options to respond to students based on the results. You can easily adapt the survey to fit your course needs. 
+The questionnaire and the handout with suggestions offer options to respond to students based on the results. You can easily adapt the survey to fit your course needs.
 
 <a href="assets/files/entry-survey/Entry_Survey.pdf" target="_blank" rel="noopener noreferrer">Entry Survey Questionnaire</a> &#124; <a href="assets/files/entry-survey/Questions_Rationale.pdf" target="_blank" rel="noopener noreferrer">Questions Rationale</a> &#124; <a href="assets/files/entry-survey/Activities_Based_On_Results.pdf" target="_blank" rel="noopener noreferrer">Activities Based On Results</a>
 
@@ -72,6 +81,7 @@ What suggestions do you have for the instructor to improve your learning?</p>
 
 **Final Course Evaluation**: Collecting Actionable Student Feedback <br>
 This POD Innovation Award-winning resource encourages broad participation and meaningful student feedback during final course evaluations. Before students complete their final course evaluations, take a few minutes to help them reflect and prepare to give specific, descriptive, empathetic feedback.
+
 1. Write the course learning outcomes on the board and ask students to think about how the course helped them make progress toward those outcomes.
 2. Share the student feedback rubric to guide students as they reflect on their learning experiences and the instructional support they received.
 3. Consider embedding <a href="https://www.youtube.com/watch?v=p2Vxiree0bU" target="_blank" rel="noopener noreferrer">this short video</a> on giving feedback on teaching in your presentation to show students how to make their feedback specific and actionable.
@@ -79,8 +89,6 @@ This POD Innovation Award-winning resource encourages broad participation and me
 Reference:
 Signorini, A., Abuan, M., Pakkanal, G. & Dorantes, S. (2020). Students Helping Students Provide Valuable Feedback on Course Evaluations. To Improve the Academy. A Journal of Educational Development. DOI: https://doi.org/10.3998/tia.17063888.0039.204
 
-
-
-<!-- {% include_relative _includes/publications.md %} --> 
+{% include_relative _includes/publications.md %}
 
 <!-- {% include_relative _includes/service.md %} -->
