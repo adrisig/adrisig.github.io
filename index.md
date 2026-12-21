@@ -108,7 +108,10 @@ layout: homepage
   <h2>Pedagogical Resources</h2>
   <p class="section-intro">Practical tools for listening to students, responding to their insights, and closing the assessment cycle.</p>
   <figure class="assessment-timeline">
-    <img src="assets/img/Pedagogical_Assessment_Timeline.png" alt="Assessment timeline: entry survey, mid-term feedback, and final course evaluation" loading="lazy">
+    <div class="assessment-timeline-graphic" aria-label="Pedagogical assessment timeline: Entry Survey, Mid-Term Feedback, Final Course Evaluation, Impact" role="img">
+      <img src="assets/img/Pedagogical_Assessment_Timeline.png" alt="" loading="lazy">
+      <span class="assessment-impact" aria-hidden="true">Impact</span>
+    </div>
     <figcaption>Pedagogical assessment timeline</figcaption>
   </figure>
   <article class="resource">
