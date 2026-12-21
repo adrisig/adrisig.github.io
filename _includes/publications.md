@@ -1,4 +1,6 @@
-<h2 id="publications" class="publications-heading">Publications</h2>
+<h2 id="publications" class="publications-heading" style="scroll-margin-top: 20px;">
+<a href="#publications">Publications</a>
+</h2>
 
 <div class="publications">
 <ol class="bibliography">
@@ -16,7 +18,7 @@
     {% endif %}
   </div>
   <div class="col-sm-9">
-    <div class="title">{% if link.pdf %}<a href="{{ link.pdf }}">{{ link.title }}</a>{% else %}{{ link.title }}{% endif %}</div>
+    <div class="title">{% if link.permalink %}<a href="{{ link.permalink }}" target="_blank" rel="noopener">{{ link.title }}</a>{% else %}{{ link.title }}{% endif %}</div>
     <div class="author">{{ link.authors }}</div>
     <div class="periodical"><em>{{ link.conference }}</em></div>
     <div class="links">
@@ -30,10 +32,13 @@
       <a href="{{ link.page }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Project Page</a>
       {% endif %}
       {% if link.bibtex %}
-      <a href="{{ link.bibtex }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">BibTex</a>
+      <a href="{{ link.bibtex }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Citation</a>
       {% endif %}
       {% if link.notes %}
       <strong><i class="notes">{{ link.notes }}</i></strong>
+      {% endif %}
+      {% if link.poster %}
+      <a href="{{ link.poster }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Poster</a>
       {% endif %}
       {% if link.others %}
       {{ link.others }}
