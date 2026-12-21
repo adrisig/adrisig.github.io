@@ -89,7 +89,10 @@ nav a:hover{color:var(--accent-ink);text-decoration:underline}
 .leadership-list{padding-left:1.2rem;max-width:920px}
 .leadership-list li{padding:4px 0}
 .assessment-timeline{display:flex;align-items:center;flex-direction:column;gap:12px;margin:24px 0;border:1px solid var(--line);background:#fff;border-radius:12px;padding:20px}
-.assessment-timeline img{max-height:120px;width:auto;max-width:100%;object-fit:contain}
+.assessment-timeline-graphic{display:grid;grid-template-columns:minmax(0,513fr) minmax(0,117fr);align-items:center;width:min(100%,630px);container-type:inline-size}
+.assessment-timeline-graphic img{width:100%;height:auto;max-width:100%;object-fit:contain}
+.assessment-impact{display:flex;align-items:center;justify-content:center;margin-left:-17%;width:100%;aspect-ratio:1.8;border:1px solid #985c15;border-radius:50%;background:#f6bb62;color:#211609;font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:clamp(10px,2.1cqi,15px);line-height:1.1;position:relative}
+@media(max-width:480px){.assessment-timeline{padding:10px}}
 .assessment-timeline figcaption{font-size:.83rem;color:#53666c}
 .resource{padding:26px;margin-bottom:16px;border:1px solid var(--line);background:var(--surface);border-radius:12px}
 .resource:last-child{margin-bottom:0}
