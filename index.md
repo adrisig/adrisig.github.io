@@ -119,7 +119,7 @@ layout: homepage
   <figure class="assessment-timeline" aria-labelledby="assessment-timeline-title">
     <figcaption id="assessment-timeline-title">
       <strong>Pedagogical Assessment Timeline</strong>
-      <span>From understanding students to examining what changed.</span>
+      <span>From getting to know your students to examining what changed.</span>
     </figcaption>
     <ol class="assessment-steps">
       <li class="assessment-step assessment-entry">
@@ -147,7 +147,7 @@ layout: homepage
   <article class="resource">
     <div class="resource-stage">Beginning of the term</div>
     <h3>Entry Survey: Getting to Know Your Students</h3>
-    <p>The first weeks of class are an important time to set the tone and better understand your students’ backgrounds, lived experiences, and preparation for the course. An entry survey can help you:</p>
+    <p>The first weeks of class are an important time to set the tone and get to know your students and learn about their backgrounds, lived experiences, and preparation for the course. An entry survey can help you:</p>
     <ul><li>Build early rapport with students.</li><li>Gather insights into their prior experiences and expectations.</li><li>Open space for conversations about course goals, structure, policies, and AI use.</li></ul>
     <p>Adapt these materials to your course needs and plan how to respond to students based on the results.</p>
     <div class="resource-links"><a href="assets/files/entry-survey/Entry_Survey.pdf">Entry survey questionnaire (PDF)</a><a href="assets/files/entry-survey/Questions_Rationale.pdf">Questions rationale (PDF)</a><a href="assets/files/entry-survey/Activities_Based_On_Results.pdf">Activities based on results (PDF)</a></div>
