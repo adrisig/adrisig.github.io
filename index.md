@@ -125,7 +125,7 @@ layout: homepage
       <li class="assessment-step assessment-entry">
         <span class="assessment-stage">Beginning of term</span>
         <strong>Entry Survey</strong>
-        <span class="assessment-purpose">Understand students</span>
+        <span class="assessment-purpose">Get to know your students</span>
       </li>
       <li class="assessment-step assessment-mid">
         <span class="assessment-stage">Midpoint</span>
