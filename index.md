@@ -61,7 +61,7 @@ layout: homepage
     <article class="project">
       <figure class="project-photo">
         <img src="{{ '/assets/img/projects/satal-research.jpg' | relative_url }}" alt="A UC Merced student presenting a research poster at the FACTS Summer Bridge symposium" width="1279" height="853" loading="lazy" decoding="async">
-        <figcaption><a href="https://images.ucmerced.edu/bp/#/folder/11065391/137808193">FACTS Summer Bridge symposium · UC Merced Image Library</a></figcaption>
+        <!-- Photo source and credit: FACTS Summer Bridge symposium · UC Merced Image Library — https://images.ucmerced.edu/bp/#/folder/11065391/137808193 -->
       </figure>
       <div><h3>Students Assessing Teaching and Learning (SATAL)</h3>
       <p>SATAL engages undergraduate students as pedagogical partners in gathering and interpreting student perspectives, facilitating classroom assessment, and collaborating with faculty to improve teaching and learning. It provides a setting for investigating student agency, equitable assessment, and responsive pedagogical change.</p>
@@ -70,7 +70,7 @@ layout: homepage
     <article class="project">
       <figure class="project-photo">
         <img src="{{ '/assets/img/projects/learning-assistants-classroom.jpg' | relative_url }}" alt="A UC Merced instructor interacting with students working together at classroom tables" width="1280" height="853" loading="lazy" decoding="async">
-        <figcaption><a href="https://images.ucmerced.edu/bp/#/folder/11065392/97602901">Collaborative classroom · Dawn Elizabeth Johnsen / UC Merced Image Library</a></figcaption>
+        <!-- Photo source and credit: Collaborative classroom · Dawn Elizabeth Johnsen / UC Merced Image Library — https://images.ucmerced.edu/bp/#/folder/11065392/97602901 -->
       </figure>
       <div><h3>Learning Assistant Program (LA)</h3>
       <p>In collaboration with faculty and student Learning Assistants, this initiative supports peer learning and active learning. Our work explores how pedagogical preparation, faculty–student partnerships, and institutional support can create sustainable opportunities for student engagement and success.</p></div>
@@ -78,7 +78,7 @@ layout: homepage
     <article class="project">
       <figure class="project-photo">
         <img src="{{ '/assets/img/projects/character-education-dialogue.jpg' | relative_url }}" alt="Two UC Merced undergraduate students seated in conversation with study materials" width="1280" height="853" loading="lazy" decoding="async">
-        <figcaption><a href="https://images.ucmerced.edu/bp/#/folder/11065389/100612766">Student conversation · Elena Zhukova / UC Merced Image Library</a></figcaption>
+        <!-- Photo source and credit: Student conversation · Elena Zhukova / UC Merced Image Library — https://images.ucmerced.edu/bp/#/folder/11065389/100612766 -->
       </figure>
       <div><h3>Educating Character Initiative (ECI)</h3>
       <p>Through a grant-supported collaborative project, students, faculty, and staff co-design educational experiences that cultivate respect, open-mindedness, courage, and curiosity. We explore how character development can become an intentional part of existing educational programs and partnerships.</p></div>
