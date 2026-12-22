@@ -8,7 +8,7 @@
   {% if site.keywords %}<meta name="keywords" content="{{ site.keywords | escape }}">{% endif %}
   {% if site.canonical %}<link rel="canonical" href="{{ site.canonical }}">{% endif %}
   <link rel="icon" href="{{ site.favicon | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v={{ site.github.build_revision | default: 'project-photos' }}">
 </head>
 <body{% if site.auto_dark_mode %} class="auto-dark"{% endif %}>
   <a href="#main" class="skip-link">Skip to content</a>
